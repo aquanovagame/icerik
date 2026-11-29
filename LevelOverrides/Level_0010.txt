@@ -1,11 +1,11 @@
 # AquaNova — Level Düzenleyici ile kaydedildi
 level: 10
 band: Medium
-moves: 14
+moves: 20
 colors: 4
 goal: ClearCrate All
-goal: CollectColor Crab 50
-goal: CollectColor Fish 50
+goal: CollectColor Crab 35
+goal: CollectColor Fish 35
 stars: 8500 17000 27200
 region: Sığ Sular
 map:
