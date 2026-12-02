@@ -1,0 +1,19 @@
+# AquaNova — Level Düzenleyici ile kaydedildi
+level: 142
+band: Medium
+moves: 32
+colors: 3
+goal: CollectColor Turtle 3
+goal: CollectColor Crab 30
+goal: OpenBottle All
+eggs: 0.35 30
+stars: 3100 6300 9000
+region: Mercan Resifi
+map:
+#XXXXX#
+WHEHEHW
+W..C..W
+W.C#C.W
+W..H..W
+...E...
+#.....#
