@@ -7,4 +7,5 @@ LevelOverrides/Level_0017.txt b4c9b670c4a9
 LevelOverrides/Level_0018.txt 99db3156505f
 LevelOverrides/Level_0142.txt 1fb9ad26afa8
 LevelOverrides/Level_0188.txt f1ab58956bbb
+LevelOverrides/Level_0240.txt 3d116ce00f0b
 LevelOverrides/Level_0660.txt 9e4be3bde9d8

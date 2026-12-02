@@ -1,0 +1,19 @@
+# AquaNova — Level Düzenleyici ile kaydedildi
+level: 240
+band: VeryHard
+moves: 15
+colors: 4
+goal: ClearCrate All
+goal: OpenBottle All
+goal: CollectColor Crab 250
+stars: 24100 48200 77100
+region: Bölge 7
+map:
+.......
+.XXXXX.
+..FYF..
+...G...
+...G...
+..FYF..
+.XWWWX.
+XXDWDXX
