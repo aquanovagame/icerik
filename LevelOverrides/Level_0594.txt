@@ -1,0 +1,18 @@
+# AquaNova — Level Düzenleyici ile kaydedildi
+level: 594
+band: Hard
+moves: 12
+colors: 4
+goal: ClearPuffer All
+goal: OpenBottle All
+goal: ClearNet 5
+stars: 6700 13500 21500
+region: Bölge 12
+map:
+X.....X
+YW.P.XW
+#XWPWW#
+##.P.##
+#.....#
+.......
+.NNNNN.
