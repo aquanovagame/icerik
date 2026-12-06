@@ -1,0 +1,23 @@
+# Nova'nın Yılbaşı Ağacı — oyun sürümü 0.1.9+ okur (TreeEvent.cs). Tarihler UTC, end günü dahil DEĞİL.
+id=yilbasi2026
+start=20261215
+end=20270102
+
+# Puan: kazanma 2, her 10. (zor) level 4, 3 yıldız +1, kaybetme 1. 10 puan = 1 top; 3 top = 1 kat; 5 kat.
+capacity=10 win=2 hard=4 star3=1 lose=1
+balls=3 tiers=5
+
+# Kat hediyeleri (bol: her güçlendiriciden 2'şer). life:<dakika> = sınırsız can.
+tier1=Hammer:2,Shuffle:2,life:30
+tier2=StartRocket:2,StartBomb:2,ColorChanger:2
+tier3=RowSweep:2,ColumnSweep:2,StartStar:2,life:60
+tier4=Hammer:2,StartRocket:2,StartBomb:2,EggCracker:2
+tier5=Hammer:3,ColorChanger:3,StartRocket:3,StartBomb:3,StartStar:3,life:180
+
+# Ağaç bitince her dolan top: rastgele 2 güçlendirici (sonsuz).
+after=random:2
+
+# Okyanusun Işıkları — bütün oyuncuların toplam topu: eşik|hediye
+shared1=150|Hammer:2,StartRocket:2,life:30
+shared2=400|ColorChanger:2,StartBomb:2,life:60
+shared3=800|Hammer:3,StartRocket:3,StartBomb:3,StartStar:3,life:120

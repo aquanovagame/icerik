@@ -11,3 +11,29 @@ LevelOverrides/Level_0240.txt 3d116ce00f0b
 LevelOverrides/Level_0594.txt 2f677cd7bb4f
 LevelOverrides/Level_0660.txt 9e4be3bde9d8
 Audio/Music/MainTheme.ogg e551f86d1870 min=0.1.9
+Sprites/Event/Tree/Bauble_Empty.png 274d2f316da2 512x512 min=0.1.9
+Sprites/Event/Tree/Bauble_Full.png e0924e208205 512x512 min=0.1.9
+Sprites/Event/Tree/Gift_1.png 696810f69837 400x400 min=0.1.9
+Sprites/Event/Tree/Gift_2.png a0b572b4e59b 400x400 min=0.1.9
+Sprites/Event/Tree/Gift_3.png 44eeb2926169 400x400 min=0.1.9
+Sprites/Event/Tree/Gift_4.png 6f81ada257c4 400x400 min=0.1.9
+Sprites/Event/Tree/Gift_5.png 0d476828d21f 400x400 min=0.1.9
+Sprites/Event/Tree/Gift_Open.png a180fd62b473 600x600 min=0.1.9
+Sprites/Event/Tree/Nova.png fc37c4941111 512x509 min=0.1.9
+Sprites/Event/Tree/TreeBackground.jpg 3fddd3af3a6b 1080x1920 min=0.1.9
+Sprites/Event/Tree/TreeEventButton.png 681092888774 496x512 min=0.1.9
+Sprites/Event/Tree/Tree_0.png 2a1c9892fc1d 1024x1024 min=0.1.9
+Sprites/Event/Tree/Tree_1.png fb99dd959fc5 1024x1024 min=0.1.9
+Sprites/Event/Tree/Tree_2.png af1090fb351f 1024x1024 min=0.1.9
+Sprites/Event/Tree/Tree_3.png dbd3f79f3dfd 1024x1024 min=0.1.9
+Sprites/Event/Tree/Tree_4.png f98c6c9d44a2 1024x1024 min=0.1.9
+Sprites/Event/Tree/Tree_5.png 6e04b66446f1 1024x1024 min=0.1.9
+Sprites/Event/Tree/UI_Banner.png cb94c3c56980 1224x362 min=0.1.9
+Sprites/Event/Tree/UI_Bubble.png f3b00594307f 717x381 min=0.1.9
+Sprites/Event/Tree/UI_Close.png 752299673a4f 290x305 min=0.1.9
+Sprites/Event/Tree/UI_GiftCard.png b7ff524d4099 698x298 min=0.1.9
+Sprites/Event/Tree/UI_InfoCream.png 93c14d2590b3 499x275 min=0.1.9
+Sprites/Event/Tree/UI_InfoNavy.png 02a2756c5339 831x292 min=0.1.9
+Sprites/Event/Tree/UI_ProgressBar.png 27db91105b7c 1228x252 min=0.1.9
+Sprites/Event/Tree/UI_TimerBar.png 17bd26858e7e 1385x273 min=0.1.9
+Data/TreeEvent.txt bb6c599e1139 min=0.1.9
