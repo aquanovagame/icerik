@@ -5,6 +5,8 @@ ArenaLevelBackground.jpg 0821ce814cb6
 ArenaLevels.txt 6844361eb100
 ArenaMusic.ogg e551f86d1870
 ArenaName.txt 5032a4161c3b
+ArenaNode.png 1b9bfefef9fa
+ArenaNode_Locked.png 885568f2cfd8
 ArenaNodes.txt 31790aa80275
 ArenaRankBoard.jpg b947d9f061d7
 Arena_1.jpg 6b745ceaafa7
