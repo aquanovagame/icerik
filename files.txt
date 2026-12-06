@@ -10,3 +10,4 @@ LevelOverrides/Level_0188.txt f1ab58956bbb
 LevelOverrides/Level_0240.txt 3d116ce00f0b
 LevelOverrides/Level_0594.txt 2f677cd7bb4f
 LevelOverrides/Level_0660.txt 9e4be3bde9d8
+Audio/Music/MainTheme.ogg e551f86d1870 min=0.1.9
