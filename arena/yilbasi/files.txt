@@ -24,6 +24,7 @@ Crate1.png 4c3bcfc6b383
 Crate2.png 1a693d359712
 Crate3.png bc84eeca67b9
 Duello_Katil_Dugme.png 77143ea54ba0
+Duello_Kupa.png 03ddb49e55f5
 IceStage1.png 8025d54bca97
 IceStage2.png 8025d54bca97
 Lotus0.png 62900be4373f
