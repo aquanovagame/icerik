@@ -3,6 +3,7 @@ ArenaAnnounceFrame.png eea168902464
 ArenaFlags.txt 87b85fea0874
 ArenaLevelBackground.jpg 0821ce814cb6
 ArenaLevels.txt 6844361eb100
+ArenaMusic.ogg e551f86d1870
 ArenaName.txt 5032a4161c3b
 ArenaNodes.txt 31790aa80275
 ArenaRankBoard.jpg b947d9f061d7
