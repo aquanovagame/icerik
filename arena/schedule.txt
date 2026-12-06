@@ -4,4 +4,5 @@
 # Örnek:
 # 20261125 buzul
 20261202 turuncu
+20261209 yilbasi
 default mercan
