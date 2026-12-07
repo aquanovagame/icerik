@@ -1,19 +1,19 @@
 # AquaNova — Level Düzenleyici ile kaydedildi
 level: 18
 band: Medium
-moves: 25
-colors: 5
+moves: 26
+colors: 4
 goal: OpenBottle All
-goal: CollectColor Shell 50
-goal: CollectColor Fish 50
-stars: 5400 10800 17300
+goal: CollectColor Shell 30
+goal: CollectColor Fish 30
+stars: 3800 7600 12100
 region: Sığ Sular
 map:
 ..W.W..
-W.....W
-#.WWW.#
-##WWW##
-##WWW##
-#.WWW.#
-W.....W
+.......
+#..W..#
+##.W.##
+##.W.##
+#..W..#
+.......
 .......

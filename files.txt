@@ -1,15 +1,30 @@
 # AquaNova uzak içerik — Okyanus > Uzak İçerik > Paket Listesini Hazırla yazdı
-LevelOverrides/Level_0009.txt 96b3035383c0
-LevelOverrides/Level_0010.txt 424237c3f570
-LevelOverrides/Level_0014.txt 5eb22b54b8bb
-LevelOverrides/Level_0016.txt 3c8d38f7a497
-LevelOverrides/Level_0017.txt b4c9b670c4a9
-LevelOverrides/Level_0018.txt 99db3156505f
+LevelOverrides/Level_0001.txt ebcb69d26b16
+LevelOverrides/Level_0002.txt b984a76e75ed
+LevelOverrides/Level_0003.txt a17e28747f4b
+LevelOverrides/Level_0004.txt 05a6539d967a
+LevelOverrides/Level_0005.txt 5b21db0bdaaf
+LevelOverrides/Level_0006.txt 9364f446bf9d
+LevelOverrides/Level_0007.txt fbc720a06b10
+LevelOverrides/Level_0008.txt 82e83a35079d
+LevelOverrides/Level_0009.txt 726fb2a84ef2
+LevelOverrides/Level_0010.txt c1a0fb1ccc5e
+LevelOverrides/Level_0011.txt 4781a8a22cf1
+LevelOverrides/Level_0012.txt ba1f9469b7ce
+LevelOverrides/Level_0013.txt b4dc04c03c34
+LevelOverrides/Level_0014.txt deb465e67d12
+LevelOverrides/Level_0015.txt e99d0c47cdf2
+LevelOverrides/Level_0016.txt bd1e81514b16
+LevelOverrides/Level_0017.txt 157ac08d9889
+LevelOverrides/Level_0018.txt ef8f2ccedc44
+LevelOverrides/Level_0019.txt 26f951e86078
+LevelOverrides/Level_0020.txt 6ad4e8ba5516
 LevelOverrides/Level_0142.txt 1fb9ad26afa8
 LevelOverrides/Level_0188.txt f1ab58956bbb
 LevelOverrides/Level_0240.txt 3d116ce00f0b
 LevelOverrides/Level_0594.txt 2f677cd7bb4f
 LevelOverrides/Level_0660.txt 9e4be3bde9d8
+LevelOverrides/Level_0838.txt 96e582c571e4
 Audio/Music/MainTheme.ogg e551f86d1870 min=0.1.9
 Sprites/Event/Tree/Bauble_Empty.png 274d2f316da2 512x512 min=0.1.9
 Sprites/Event/Tree/Bauble_Full.png e0924e208205 512x512 min=0.1.9

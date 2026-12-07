@@ -1,0 +1,17 @@
+# AquaNova — Level Düzenleyici ile kaydedildi
+level: 6
+band: Easy
+moves: 20
+colors: 4
+goal: ClearCrate All
+goal: CollectColor Shell 20
+goal: CollectColor Seahorse 20
+stars: 2100 4200 6300
+region: Sığ Sular
+map:
+FF..FF
+F....F
+......
+......
+F....F
+FF..FF

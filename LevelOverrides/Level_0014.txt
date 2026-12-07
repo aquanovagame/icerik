@@ -1,12 +1,12 @@
 # AquaNova — Level Düzenleyici ile kaydedildi
 level: 14
 band: Medium
-moves: 16
+moves: 23
 colors: 4
 goal: ClearCrate All
-goal: CollectColor Shell 50
-goal: CollectColor Starfish 45
-stars: 5200 10400 15200
+goal: CollectColor Shell 25
+goal: CollectColor Starfish 25
+stars: 3600 7300 10600
 region: Sığ Sular
 map:
 RR...RR

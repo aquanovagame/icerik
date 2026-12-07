@@ -4,16 +4,16 @@ band: Medium
 moves: 20
 colors: 4
 goal: ClearCrate All
-goal: CollectColor Crab 35
-goal: CollectColor Fish 35
-stars: 8500 17000 27200
+goal: CollectColor Crab 30
+goal: CollectColor Fish 30
+stars: 6000 11900 19000
 region: Sığ Sular
 map:
-FFFRFFF
-F..R..F
+FFF.FFF
 F.....F
-RR...RR
-RR...RR
 F.....F
-F..R..F
-FFFRFFF
+.......
+.......
+F.....F
+F.....F
+FFF.FFF

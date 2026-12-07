@@ -1,0 +1,19 @@
+# AquaNova — Level Düzenleyici ile kaydedildi
+level: 838
+band: Hard
+moves: 12
+colors: 4
+goal: FindInkSquid All
+goal: ClearCrate All
+goal: CollectColor Shell 150
+stars: 13600 27100 43400
+region: Batık Gemi
+map:
+R.....R
+.R...R.
+..L.L..
+...Q...
+...K...
+..L.L..
+.R...R.
+R.....R

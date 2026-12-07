@@ -1,12 +1,12 @@
 # AquaNova — Level Düzenleyici ile kaydedildi
 level: 16
 band: Easy
-moves: 18
+moves: 23
 colors: 4
 goal: OpenBottle All
-goal: CollectColor Seahorse 40
-goal: CollectColor Shell 35
-stars: 2400 4800 7700
+goal: CollectColor Seahorse 25
+goal: CollectColor Shell 22
+stars: 1700 3400 5400
 region: Sığ Sular
 map:
 W....W
