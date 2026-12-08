@@ -1,13 +1,13 @@
 # Arena adı (0.1.7+ okur): her satır "dil-kodu ad"
-tr Yılbaşı Kupası
-en Winter Holiday Cup
-de Winterfest-Pokal
-es Copa de Navidad
-pt Copa de Natal
-fr Coupe de Noël
-id Piala Liburan Musim Dingin
-ru Новогодний Кубок
-ja 冬のホリデーカップ
-ko 겨울 축제 컵
-zh-Hans 冬季节日杯
-zh-Hant 冬季節日盃
+tr Kış Oyunları
+en Winter Games
+de Winterspiele
+es Juegos de Invierno
+pt Jogos de Inverno
+fr Jeux d'Hiver
+id Permainan Musim Dingin
+ru Зимние игры
+ja ウィンターゲームズ
+ko 겨울 게임
+zh-Hans 冰上运动会
+zh-Hant 冰上運動會

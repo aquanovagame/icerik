@@ -1,3 +1,5 @@
-# Tema ayarları (0.1.7+ okur): her satırda bir bayrak
+# Tema ayarları (0.1.7+ okur): her satırda bir bayrak (NoBottleBack: çanın arkasında krem karo yok, 0.1.9+)
 NoSharks
 NoJellyfish
+NoBottleBack
+Snow

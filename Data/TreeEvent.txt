@@ -1,6 +1,6 @@
 # Nova'nın Yılbaşı Ağacı — oyun sürümü 0.1.9+ okur (TreeEvent.cs). Tarihler UTC, end günü dahil DEĞİL.
 id=yilbasi2026
-start=20261215
+start=20261225
 end=20270102
 
 # Puan: kazanma 2, her 10. (zor) level 4, 3 yıldız +1, kaybetme 1. 10 puan = 1 top; 3 top = 1 kat; 5 kat.
